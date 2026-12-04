@@ -17,8 +17,8 @@ Ce qui est important pour ce public : S'amuser, défier l'autorité, s'exprimer 
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| Jet Set Radio | Style, mouvement, environnements, défis | ... | Mon jeu consiste principalement à prendre des photos plutôt que faire des graffitis. |
-| Umurangi Generation | Style, système de caméra, univers | Le gameplay se limite à prendre des photos. | Dans mon jeu, les actions du joueurs ont un impact sur les évènements et il y a des ennemis. |
+| Jet Set Radio | Style, mouvement, environnements, défis | Gameplay parfois répétitif. | Mon jeu consiste principalement à prendre des photos plutôt que faire des graffitis. |
+| Umurangi Generation | Style, système de caméra, univers | Gameplay limité à prendre des photos. | Dans mon jeu, les actions du joueurs ont un impact sur les évènements et il y a des ennemis. |
 
 ## 2. Le concept
 
