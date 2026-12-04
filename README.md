@@ -17,7 +17,7 @@ Ce qui est important pour ce public : S'amuser, défier l'autorité, s'exprimer 
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| Jet Set Radio | ... | ... | ... |
+| Jet Set Radio | ... | ... | Mon jeu consiste principalement à prendre des photos plutôt que faire des graffitis. |
 | Umurangi Generation | ... | ... | ... |
 
 ## 2. Le concept
