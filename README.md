@@ -9,23 +9,23 @@ Phrase choc : ...
 
 ### Le public cible
 
-Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : ...
+Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : les joueurs de 16 à 25 ans qui aiment les jeux où on peut déffier l'autorité.
 
-Ce qui est important pour ce public : ...
+Ce qui est important pour ce public : S'amuser, défier l'autorité, s'exprimer artistiquement.
 
 ### La concurrence
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| ... | ... | ... | ... |
-| ... | ... | ... | ... |
+| Jet Set Radio | ... | ... | ... |
+| Umurangi Generation | ... | ... | ... |
 
 ## 2. Le concept
 
-- Catégorie et genre : Action et photographie
-- Plateforme(s) : PC
-- Le concept en une phrase (un personnage, un objectif, un obstacle) : ...
-- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : ...
+- Catégorie et genre : Action et photographie.
+- Plateforme(s) : PC.
+- Le concept en une phrase (un personnage, un objectif, un obstacle) : Prendre des photos et les publier via des affiches et journaux pour attiser la colère des masses contre le statuquo d'une société cyberpunk.
+- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : , pour prendre des photos meilleures ou différentes
 
 ### Les éléments importants appliqués au projet
 
