@@ -9,7 +9,7 @@ Phrase choc : ...
 
 ### Le public cible
 
-Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : les joueurs de 16 à 25 ans qui aiment les jeux où on peut déffier l'autorité.
+Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : les joueurs de 16 à 25 ans qui aiment les jeux où on peut défier l'autorité.
 
 Ce qui est important pour ce public : S'amuser, défier l'autorité, s'exprimer artistiquement.
 
@@ -24,14 +24,14 @@ Ce qui est important pour ce public : S'amuser, défier l'autorité, s'exprimer 
 
 - Catégorie et genre : Action et photographie.
 - Plateforme(s) : PC.
-- Le concept en une phrase (un personnage, un objectif, un obstacle) : Prendre des photos et les publier via des affiches et journaux pour attiser la colère des masses contre le statuquo d'une société cyberpunk.
+- Le concept en une phrase (un personnage, un objectif, un obstacle) : Prendre des photos et les publier via des affiches et journaux pour attiser la colère des masses contre le statuquo, la police et l'extrême droite d'une société cyberpunk.
 - Durée d'une partie et rejouabilité (pourquoi recommencer ?) : , pour prendre des photos meilleures ou différentes
 
 ### Les éléments importants appliqués au projet
 
 <!-- Au minimum 4 éléments présentés : au moins fun, flow, mécaniques ou boucle/phases de jeu, agentivité ou narration -->
 
-- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : ...
+- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : Défier l'autorité.
 - **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : ...
 - **Les mécaniques** :
     - Objectif, condition de victoire, condition de défaite : ...
