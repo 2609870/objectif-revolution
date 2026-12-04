@@ -25,7 +25,7 @@ Ce qui est important pour ce public : S'amuser, défier l'autorité, s'exprimer 
 - Catégorie et genre : Action et photographie.
 - Plateforme(s) : PC.
 - Le concept en une phrase (un personnage, un objectif, un obstacle) : Prendre des photos et les publier via des affiches et journaux pour attiser la colère des masses contre le statuquo, la police et l'extrême droite d'une société cyberpunk.
-- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : , pour prendre des photos meilleures ou différentes
+- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : , pour prendre des photos meilleures ou différentes, fins alternatives,
 
 ### Les éléments importants appliqués au projet
 
